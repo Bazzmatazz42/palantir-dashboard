@@ -1,7 +1,7 @@
-// Auto-generated from sources_master.json. Last updated: 2026-12-27T12:59:45Z
+// Auto-generated from sources_master.json. Last updated: 2026-12-27T22:02:19Z
 window.SOURCES_MASTER = {
   "version": "1.0",
-  "updated": "2026-12-27T12:59:45.505501+00:00",
+  "updated": "2026-12-27T22:02:19.305384+00:00",
   "sources": [
     {
       "id": "src_001",
